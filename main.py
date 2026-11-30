@@ -19,7 +19,7 @@ logging.basicConfig(
 )
 
 # Aapka Telegram Bot Token
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "9258027495:AAGzgUoPHsqmZ3pH7U6dv3PAJ625l_0IIac")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "8674319700:AAHR_YmrI13NRoCbzmrQvIuTQM1wyTU1mnY")
 
 # Users aur transactions data store karne ke liye
 user_stars_db = {}
