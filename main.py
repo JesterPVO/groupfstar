@@ -19,7 +19,7 @@ logging.basicConfig(
 )
 
 # Aapka Telegram Bot Token
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "8674319700:AAHR_YmrI13NRoCbzmrQvIuTQM1wyTU1mnY")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "9110939975:AAHkGUtE1DRlZvro804jXxK8snpawiE_QBk")
 
 # Users aur transactions data store karne ke liye
 user_stars_db = {}
@@ -79,7 +79,7 @@ async def successful_payment_callback(update: Update, context: ContextTypes.DEFA
     # Successful payment message
     await update.message.reply_text(
         f"Thank you for your payment of {amount} Stars!\n\n"
-        f"Contact @jasonpvo for your stuff."
+        f"Contact @ghostpvo for your stuff."
     )
 
 async def stats(update: Update, context: ContextTypes.DEFAULT_TYPE):
